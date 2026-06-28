@@ -1,0 +1,15 @@
+{
+  "name": "circuit-breaker-state-machine",
+  "version": "1.0.0",
+  "description": "BE-3 — Fault-Tolerant Circuit Breaker State Machine (CLOSED / OPEN / HALF-OPEN)",
+  "type": "module",
+  "scripts": {
+    "demo": "tsx src/demo.ts",
+    "server": "tsx src/server.ts",
+    "test": "node --import tsx --test src/**/*.test.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
